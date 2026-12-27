@@ -10,6 +10,7 @@ SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
 [![Lint Check (pre-commit)](https://github.com/bemanproject/movable_box/actions/workflows/pre-commit-check.yml/badge.svg)](https://github.com/bemanproject/movable_box/actions/workflows/pre-commit-check.yml)
 [![Coverage](https://coveralls.io/repos/github/bemanproject/movable_box/badge.svg?branch=main)](https://coveralls.io/github/bemanproject/movable_box?branch=main)
 ![Standard Target](https://github.com/bemanproject/beman/blob/main/images/badges/cpp29.svg)
+
 <!-- markdownlint-restore -->
 
 `beman.movable_box` provides `movable_box<T>`, a public library version of the ranges
@@ -79,6 +80,9 @@ This project requires at least the following to build:
 * (Test Only) Catch2
 
 You can disable building tests by setting CMake option `BEMAN_MOVABLE_BOX_BUILD_TESTS` to
+`OFF` when configuring the project.
+
+You can disable building examples by setting CMake option `BEMAN_MOVABLE_BOX_BUILD_EXAMPLES` to
 `OFF` when configuring the project.
 
 ### Supported Platforms
